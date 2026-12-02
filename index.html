@@ -1,124 +1,1305 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Privacy Policy - Water Tracker &amp; Reminder</title>
+
+    <meta name="description" content="Privacy Policy for Water Tracker & Reminder. Learn how your hydration data, personal information, permissions, and third-party services are handled.">
+
+    <meta name="robots" content="index, follow">
+
+    <title>Privacy Policy - Water Tracker & Reminder</title>
+
     <style>
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-            line-height: 1.6;
-            color: #333333;
-            max-width: 900px;
-            margin: 0 auto;
-            padding: 30px 20px;
-            background-color: #f9f9f9;
+        :root {
+            --primary: #1686d9;
+            --primary-dark: #0969b5;
+            --background: #f4f8fc;
+            --surface: #ffffff;
+            --text: #253247;
+            --muted: #68778b;
+            --border: #e2eaf2;
+            --notice: #eaf5ff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
             scroll-behavior: smooth;
+            scroll-padding-top: 25px;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont,
+                "Segoe UI", Roboto, Arial, sans-serif;
+            background: var(--background);
+            color: var(--text);
+            line-height: 1.75;
+            font-size: 15px;
         }
 
         .container {
-            background: #ffffff;
-            padding: 40px;
-            border-radius: 8px;
-            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            max-width: 960px;
+            margin: 40px auto;
+            padding: 0 20px;
         }
 
-        h1.center-title {
-            color: #1a73e8;
+        .header {
+            background: linear-gradient(135deg, #087acb, #27a8e8);
+            color: white;
+            padding: 45px 35px;
+            border-radius: 18px;
+            margin-bottom: 25px;
+            box-shadow: 0 8px 25px rgba(22, 134, 217, 0.15);
+        }
+
+        .header h1 {
             font-size: 32px;
-            text-align: center;
-            margin-bottom: 20px;
+            line-height: 1.3;
+            margin-bottom: 12px;
+        }
+
+        .header p {
+            font-size: 15px;
+            opacity: 0.95;
+        }
+
+        .effective-date {
+            display: inline-block;
+            margin-top: 18px;
+            padding: 6px 14px;
+            border-radius: 30px;
+            background: rgba(255,255,255,0.18);
+            font-size: 13px;
+        }
+
+        .content {
+            background: var(--surface);
+            padding: 35px;
+            border-radius: 16px;
+            box-shadow: 0 4px 20px rgba(30, 60, 90, 0.04);
         }
 
         h2 {
-            color: #202124;
-            margin-top: 35px;
-            font-size: 20px;
-            border-bottom: 1px solid #e0e0e0;
-            padding-bottom: 8px;
+            font-size: 23px;
+            color: #173d63;
+            margin-top: 38px;
+            margin-bottom: 15px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid var(--border);
+            line-height: 1.4;
         }
 
         h3 {
-            color: #3c4043;
             font-size: 17px;
-            margin-top: 20px;
+            color: var(--primary-dark);
+            margin-top: 23px;
+            margin-bottom: 10px;
         }
 
-        p, li {
-            font-size: 15px;
-            color: #444444;
+        p {
+            margin-bottom: 15px;
         }
 
         ul, ol {
-            padding-left: 20px;
+            margin: 10px 0 20px 25px;
         }
 
         li {
-            margin-bottom: 8px;
+            margin-bottom: 7px;
+            padding-left: 3px;
         }
 
-        .meta-info {
-            background: #f1f3f4;
-            padding: 15px;
-            border-radius: 6px;
-            margin-bottom: 25px;
-        }
-
-        .toc {
-            background: #f8f9fa;
-            border: 1px solid #dadce0;
-            padding: 20px;
-            border-radius: 6px;
-            margin-bottom: 30px;
-        }
-
-        .toc a, a {
-            color: #1a73e8;
+        a {
+            color: var(--primary-dark);
             text-decoration: none;
+            overflow-wrap: anywhere;
         }
 
-        .toc a:hover, a:hover {
+        a:hover {
             text-decoration: underline;
         }
 
-        .email-link {
-            color: #1a73e8;
-            font-weight: bold;
-            text-decoration: none;
+        .intro {
+            font-size: 16px;
+        }
+
+        .notice {
+            background: var(--notice);
+            border-left: 4px solid var(--primary);
+            padding: 17px 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+
+        .notice p:last-child {
+            margin-bottom: 0;
+        }
+
+        .toc {
+            background: #f7faff;
+            border: 1px solid var(--border);
+            padding: 24px;
+            border-radius: 12px;
+            margin: 25px 0;
+        }
+
+        .toc h2 {
+            margin-top: 0;
+            border: none;
+            padding-bottom: 5px;
+            font-size: 20px;
+        }
+
+        .toc ol {
+            columns: 2;
+            column-gap: 35px;
+            margin-bottom: 0;
+        }
+
+        .toc li {
+            break-inside: avoid;
+            font-size: 14px;
+            margin-bottom: 8px;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 25px 10px;
+            color: var(--muted);
+            font-size: 13px;
+        }
+
+        .footer a {
+            font-weight: 600;
         }
 
         @media (max-width: 600px) {
-            body {
-                padding: 15px 10px;
+            .container {
+                margin: 15px auto;
+                padding: 0 12px;
             }
 
-            .container {
+            .header {
+                padding: 30px 22px;
+                border-radius: 13px;
+            }
+
+            .header h1 {
+                font-size: 26px;
+            }
+
+            .content {
                 padding: 22px 18px;
             }
 
-            h1.center-title {
-                font-size: 27px;
+            h2 {
+                font-size: 20px;
+            }
+
+            .toc {
+                padding: 18px;
+            }
+
+            .toc ol {
+                columns: 1;
+            }
+
+            body {
+                font-size: 14px;
             }
         }
     </style>
 </head>
+
 <body>
-    <div class="container">
 
-        <h1 class="center-title">Privacy Policy</h1>
+<div class="container">
 
-        <div class="meta-info">
-            <p><strong>App Name:</strong> Water Tracker &amp; Reminder</p>
-            <p><strong>Effective Date:</strong> December 2, 2026</p>
+    <header class="header">
+        <h1>Privacy Policy</h1>
+        <p>Water Tracker &amp; Reminder</p>
+        <span class="effective-date">
+            Effective Date: December 2, 2026
+        </span>
+    </header>
+
+    <main class="content">
+
+        <p class="intro">
+            Water Tracker &amp; Reminder is designed to help users estimate
+            their daily water intake goals, track their daily hydration,
+            maintain drinking history, and receive reminders to drink water.
+        </p>
+
+        <p>
+            The App processes your personal profile information, hydration
+            records, preferences, and reminder settings primarily on your
+            device. Your age, weight, gender, pregnancy or breastfeeding
+            status, and other profile information are used to calculate
+            an estimated daily hydration goal.
+        </p>
+
+        <div class="notice">
+            <p>
+                <strong>Important Privacy Information:</strong>
+                We do not operate our own server or backend to collect,
+                store, or process your profile information, water intake
+                records, or reminder data. These features work locally
+                on your device.
+            </p>
         </div>
 
-        <!--
-        Paste the complete policy sections from your existing
-        Water Tracker Privacy Policy here, preserving their content.
-        -->
+        <p>
+            However, the App uses certain third-party services, including
+            Google AdMob, Firebase, and Google Play services, which may
+            collect and process limited technical, advertising, analytics,
+            crash-related, and purchase-related information according to
+            their respective privacy policies.
+        </p>
 
-        <h2 id="sec18">18. Contact Us</h2>
+        <p>
+            This Privacy Policy explains how the App handles your
+            information, uses device permissions, and interacts with
+            third-party services.
+        </p>
+
+        <nav class="toc">
+            <h2>Contents</h2>
+            <ol>
+                <li><a href="#section1">Interpretation and Definitions</a></li>
+                <li><a href="#section2">Collecting and Using Your Data</a></li>
+                <li><a href="#section3">Health and Hydration Information</a></li>
+                <li><a href="#section4">App Permissions</a></li>
+                <li><a href="#section5">User Consent for Permissions</a></li>
+                <li><a href="#section6">Data Exporting and Sharing</a></li>
+                <li><a href="#section7">Feedback-Related Information</a></li>
+                <li><a href="#section8">Third-Party Services and SDKs</a></li>
+                <li><a href="#section9">Data Safety Summary</a></li>
+                <li><a href="#section10">Data Retention and Deletion</a></li>
+                <li><a href="#section11">GDPR Privacy</a></li>
+                <li><a href="#section12">CCPA / US State Privacy Rights</a></li>
+                <li><a href="#section13">Children's Privacy</a></li>
+                <li><a href="#section14">Medical Disclaimer</a></li>
+                <li><a href="#section15">Links to Other Websites</a></li>
+                <li><a href="#section16">Data Security</a></li>
+                <li><a href="#section17">Changes to This Policy</a></li>
+                <li><a href="#section18">Contact Us</a></li>
+            </ol>
+        </nav>
+
+        <h2 id="section1">1. Interpretation and Definitions</h2>
+
+        <h3>Interpretation</h3>
+        <p>
+            Words with capitalized initial letters have specific meanings
+            defined under the following conditions. These definitions have
+            the same meaning whether they appear in singular or plural.
+        </p>
+
+        <h3>Definitions</h3>
+        <ul>
+            <li><strong>Application or App:</strong> Refers to Water Tracker &amp; Reminder, the software application provided by us.</li>
+            <li><strong>You:</strong> Means the individual accessing or using the App.</li>
+            <li><strong>Personal Data:</strong> Means information relating to an identified or identifiable individual.</li>
+            <li><strong>Health-Related Information:</strong> Means profile information such as age, weight, gender, pregnancy or breastfeeding status, and other information used to estimate hydration requirements.</li>
+            <li><strong>Local Data:</strong> Refers to profile information, water intake records, daily goals, settings, reminders, and other information stored within the App on your device.</li>
+            <li><strong>Usage Data:</strong> Refers to technical, advertising, analytics, and diagnostic information that may be collected by third-party services when the App is used.</li>
+        </ul>
+
+        <h2 id="section2">2. Collecting and Using Your Data</h2>
+
+        <h3>Local Data Processing</h3>
+
+        <p>
+            The App is designed as an on-device hydration tracking utility.
+        </p>
+
+        <p>
+            Your profile information, hydration records, daily goals,
+            and reminder preferences are processed and stored locally
+            using Android's application storage mechanisms.
+        </p>
+
+        <p>
+            We do not operate an account system or developer-controlled
+            backend for these features.
+        </p>
+
+        <p>The App provides the following functionality:</p>
+
+        <p><strong>1. Personal Profile Information</strong></p>
+
+        <p>You may provide information such as:</p>
+        <ul>
+            <li>Age</li>
+            <li>Weight</li>
+            <li>Gender</li>
+            <li>Pregnancy status</li>
+            <li>Breastfeeding status</li>
+            <li>Physical activity level</li>
+            <li>Weather or temperature-related preferences</li>
+        </ul>
+
+        <p>
+            This information is used to calculate an estimated daily
+            hydration goal. You can edit your profile information later
+            through the App.
+        </p>
+
+        <p><strong>2. Water Intake Tracking</strong></p>
+
+        <p>The App records information such as:</p>
+        <ul>
+            <li>Drink type</li>
+            <li>Drink amount</li>
+            <li>Date and time of consumption</li>
+            <li>Hydration-adjusted amount</li>
+            <li>Daily water intake totals</li>
+            <li>Daily hydration goals</li>
+            <li>Historical hydration progress</li>
+        </ul>
+
+        <p>This information is stored locally on your device.</p>
+
+        <p><strong>3. Reminder Settings</strong></p>
+
+        <p>The App stores your reminder preferences, including:</p>
+        <ul>
+            <li>Reminder mode</li>
+            <li>Custom reminder times</li>
+            <li>Standard reminder schedules</li>
+            <li>Reminder intervals</li>
+            <li>Selected reminder days</li>
+            <li>Wake-up and bedtime settings</li>
+            <li>Notification, sound, and vibration preferences</li>
+        </ul>
+
+        <p>
+            These settings are used to schedule reminders locally through
+            Android's notification and alarm systems.
+        </p>
+
+        <p><strong>4. App Preferences</strong></p>
+
+        <p>
+            Other preferences, including language, volume units,
+            drink selections, themes, display settings, and widget
+            preferences, are stored locally.
+        </p>
+
+        <h3>No Developer-Controlled Server Storage</h3>
+
+        <p>
+            We do not operate our own server to receive or store your
+            personal profile information, hydration records, daily goals,
+            reminder schedules, or other locally processed App data.
+        </p>
+
+        <p>
+            We do not intentionally transmit your age, weight, gender,
+            pregnancy or breastfeeding status, or drinking history to
+            our own servers.
+        </p>
+
+        <p>
+            However, third-party services described in this Privacy Policy
+            may independently collect certain technical, advertising,
+            analytics, diagnostic, and transaction-related information.
+        </p>
+
+        <h3>Local Database and Settings</h3>
+
+        <p>The App uses:</p>
+        <ul>
+            <li>Android Room Database to manage hydration records and history.</li>
+            <li>Android DataStore to save profile information and App preferences.</li>
+            <li>Android AlarmManager and notification services to manage reminders.</li>
+        </ul>
+
+        <p>
+            These features do not require you to create an account or
+            register with us.
+        </p>
+
+        <div class="notice">
+            <p>
+                <strong>Android Backup Notice:</strong>
+                The current version of the App allows Android's backup
+                mechanism through its application configuration. Depending
+                on your device, Google backup settings, and system
+                configuration, eligible application data may be included
+                in Android backup or device-to-device transfer. Such backup
+                processing is controlled by Android and your device settings.
+            </p>
+        </div>
+
+        <h2 id="section3">3. Health and Hydration Information</h2>
+
+        <p>
+            The App asks for certain personal and health-related information
+            to estimate your daily hydration goal.
+        </p>
+
+        <p>This may include:</p>
+        <ul>
+            <li>Age</li>
+            <li>Weight</li>
+            <li>Gender</li>
+            <li>Pregnancy status</li>
+            <li>Breastfeeding status</li>
+            <li>Physical activity level</li>
+            <li>Weather-related preferences</li>
+        </ul>
+
+        <h3>Purpose of Processing</h3>
+
+        <p>
+            This information is used only for the App's hydration
+            calculation and related tracking functionality.
+        </p>
+
+        <p>
+            You can update your profile information whenever necessary.
+            Your calculated daily goal may change when you update your profile.
+        </p>
+
+        <h3>Privacy of Health-Related Information</h3>
+
+        <p>
+            Your profile information and hydration records are processed
+            locally within the App.
+        </p>
+
+        <p>
+            We do not intentionally send these profile details or hydration
+            records to our own servers, advertisers, or analytics services.
+        </p>
+
+        <p>
+            The App does not require access to a medical account or
+            medical records.
+        </p>
+
+        <h2 id="section4">4. App Permissions and How They Are Used</h2>
+
+        <p>
+            To provide its core functionality, the App requests specific
+            Android permissions.
+        </p>
+
+        <p>You can manage applicable permissions through your device settings.</p>
+
+        <h3>1. Notifications (POST_NOTIFICATIONS)</h3>
+
+        <p><strong>Purpose:</strong></p>
+        <p>
+            Used to display water-drinking reminders and hydration progress
+            notifications.
+        </p>
+
+        <p><strong>Privacy:</strong></p>
+        <p>
+            Notifications are generated locally by the App. They do not
+            require uploading your drinking history or profile information
+            to a notification server.
+        </p>
+
+        <p>
+            You can deny or revoke notification permission, but reminders
+            may not appear.
+        </p>
+
+        <h3>2. Alarms and Reminders (SCHEDULE_EXACT_ALARM)</h3>
+
+        <p><strong>Purpose:</strong></p>
+        <p>
+            Used to schedule reminders at the times selected by you,
+            including standard, custom, and interval-based reminders.
+        </p>
+
+        <p>
+            On supported Android versions, exact-alarm access may require
+            additional approval through Android system settings.
+        </p>
+
+        <p><strong>Privacy:</strong></p>
+        <p>
+            Alarm schedules are managed locally on your device. This
+            permission is not used to collect personal information.
+        </p>
+
+        <p>
+            If exact-alarm access is unavailable, reminder timing may
+            be delayed or less precise.
+        </p>
+
+        <h3>3. Boot Completed (RECEIVE_BOOT_COMPLETED)</h3>
+
+        <p><strong>Purpose:</strong></p>
+        <p>
+            Allows the App to restore or reschedule previously configured
+            reminders after your device restarts.
+        </p>
+
+        <p>
+            It also helps maintain reminder schedules after relevant system
+            time, timezone, or application-update changes.
+        </p>
+
+        <p><strong>Privacy:</strong></p>
+        <p>
+            This permission is used for reminder functionality and does
+            not collect or transmit your personal information.
+        </p>
+
+        <h3>4. Vibration (VIBRATE)</h3>
+
+        <p><strong>Purpose:</strong></p>
+        <p>
+            Allows the App to provide vibration feedback for reminders
+            and notifications according to your preferences.
+        </p>
+
+        <h3>5. Internet Access (INTERNET)</h3>
+
+        <p><strong>Purpose:</strong></p>
+        <p>Required for third-party services, including:</p>
+
+        <ul>
+            <li>Google AdMob advertisements</li>
+            <li>Firebase Analytics</li>
+            <li>Firebase Crashlytics</li>
+            <li>Firebase Remote Config</li>
+            <li>Google Play Billing</li>
+            <li>Google Play In-App Updates</li>
+            <li>Google Play In-App Reviews</li>
+            <li>Privacy and advertising consent services</li>
+        </ul>
+
+        <p>
+            Your profile information and hydration history are not
+            intentionally uploaded to our own servers through this connection.
+        </p>
+
+        <h3>6. Wi-Fi State (ACCESS_WIFI_STATE)</h3>
+
+        <p><strong>Purpose:</strong></p>
+        <p>
+            Allows supported network-related services and SDKs to obtain
+            Wi-Fi connection information when necessary.
+        </p>
+
+        <p>
+            The App does not use this permission to access your personal
+            files or hydration records.
+        </p>
+
+        <h3>7. Advertising ID (AD_ID)</h3>
+
+        <p><strong>Purpose:</strong></p>
+        <p>
+            Used by Google Mobile Ads and supported advertising services
+            for advertising, ad measurement, and related purposes.
+        </p>
+
+        <p>
+            The use of advertising identifiers is subject to Google's
+            privacy policies, applicable consent requirements, and
+            your device settings.
+        </p>
+
+        <h2 id="section5">5. User Consent for Permissions</h2>
+
+        <p>
+            The App requests permissions when required for its functionality.
+        </p>
+
+        <p>
+            You may deny or revoke permissions through Android system settings.
+        </p>
+
+        <p>
+            Some features may become unavailable or operate with limitations
+            when their required permissions are denied.
+        </p>
+
+        <p>For example:</p>
+
+        <ul>
+            <li>Without notification permission, reminders and progress notifications may not be displayed.</li>
+            <li>Without exact-alarm access, reminders may not occur at their intended exact times.</li>
+            <li>Without internet connectivity, advertisements, remote configuration, billing checks, and other online third-party services may not function properly.</li>
+        </ul>
+
+        <h2 id="section6">6. Data Exporting and Sharing</h2>
+
+        <p>
+            The App allows you to export your hydration history in
+            the following formats:
+        </p>
+
+        <ul>
+            <li>TXT</li>
+            <li>CSV</li>
+            <li>JSON</li>
+        </ul>
+
+        <h3>Exporting Information</h3>
+
+        <p>
+            Depending on the selected export format and date range,
+            exported history may contain:
+        </p>
+
+        <ul>
+            <li>Dates and times of drinking entries</li>
+            <li>Drink names and types</li>
+            <li>Drink amounts</li>
+            <li>Hydration-adjusted amounts</li>
+            <li>Daily hydration goals</li>
+            <li>Daily intake totals</li>
+            <li>Historical summaries</li>
+        </ul>
+
+        <p>
+            The export functionality runs locally on your device.
+        </p>
+
+        <h3>Sharing Exported Files</h3>
+
+        <p>
+            You decide whether to save or share exported files.
+        </p>
+
+        <p>
+            When you share an exported file using another application,
+            the file may be received, processed, or stored by the application
+            or service you choose.
+        </p>
+
+        <p>
+            We do not control the privacy practices of those external
+            applications.
+        </p>
+
+        <h3>Restoring History</h3>
+
+        <p>
+            The App also supports restoring hydration history from a
+            JSON backup file selected by you.
+        </p>
+
+        <p>
+            The selected file is processed locally by the App.
+            We do not receive the contents of your imported backup.
+        </p>
+
+        <h2 id="section7">7. Feedback-Related Device Information</h2>
+
+        <p>
+            The App provides an optional feedback feature.
+        </p>
+
+        <p>
+            If you choose to submit feedback, the App may prepare an email
+            containing:
+        </p>
+
+        <ul>
+            <li>Your selected feedback rating</li>
+            <li>Your written feedback message</li>
+            <li>App version</li>
+            <li>Device brand and model</li>
+            <li>Android operating system version</li>
+            <li>Screen resolution and density</li>
+            <li>Available application memory information</li>
+            <li>Device language and timezone</li>
+            <li>Images you voluntarily attach</li>
+        </ul>
+
+        <p>
+            This information is shared through your selected email
+            application only when you choose to submit the feedback.
+        </p>
+
+        <p>
+            We do not automatically send feedback messages or attached
+            images without your action.
+        </p>
+
+        <h2 id="section8">8. Third-Party Services and SDKs</h2>
+
+        <p>
+            The App uses certain third-party services to provide advertising,
+            analytics, diagnostics, remote configuration, billing, updates,
+            and review functionality.
+        </p>
+
+        <p>
+            These services may independently collect and process information
+            according to their respective privacy policies.
+        </p>
+
+        <p>We recommend reviewing Google's Privacy Policy:</p>
+
+        <p>
+            <a href="https://policies.google.com/privacy"
+               target="_blank" rel="noopener noreferrer">
+                https://policies.google.com/privacy
+            </a>
+        </p>
+
+        <h3>A. Google AdMob</h3>
+
+        <p>
+            We use Google AdMob to display advertisements within the App.
+        </p>
+
+        <p>AdMob may automatically collect and process information such as:</p>
+
+        <ul>
+            <li>IP address</li>
+            <li>Android Advertising ID and other device identifiers</li>
+            <li>Advertising interactions, impressions, and clicks</li>
+            <li>App interaction information</li>
+            <li>Device and application diagnostics</li>
+            <li>General technical and performance information</li>
+        </ul>
+
+        <p>
+            This information may be used for advertising, ad measurement,
+            fraud prevention, and related services.
+        </p>
+
+        <p>
+            Advertisements may be personalized or non-personalized depending
+            on your consent, applicable requirements, and device settings.
+        </p>
+
+        <p>You can manage advertising preferences through:</p>
+
+        <p>
+            <a href="https://adssettings.google.com"
+               target="_blank" rel="noopener noreferrer">
+                Google Ads Settings
+            </a>
+        </p>
+
+        <p>AdMob Privacy Information:</p>
+
+        <p>
+            <a href="https://support.google.com/admob/answer/6128543"
+               target="_blank" rel="noopener noreferrer">
+                AdMob Privacy Information
+            </a>
+        </p>
+
+        <h3>B. Firebase Analytics</h3>
+
+        <p>
+            We use Firebase Analytics to understand general App usage
+            and improve the user experience.
+        </p>
+
+        <p>The Firebase Analytics SDK may automatically collect information such as:</p>
+
+        <ul>
+            <li>App launches and sessions</li>
+            <li>App usage events</li>
+            <li>Screen views</li>
+            <li>App version</li>
+            <li>Device model</li>
+            <li>Operating system version</li>
+            <li>Language and general geographic information</li>
+            <li>App interaction and performance-related information</li>
+            <li>App-instance identifiers and advertising identifiers, where applicable</li>
+        </ul>
+
+        <p>
+            We do not intentionally send your personal hydration profile
+            or individual drinking records as custom Analytics events.
+        </p>
+
+        <p>Firebase Analytics Privacy Information:</p>
+
+        <p>
+            <a href="https://firebase.google.com/policies/analytics"
+               target="_blank" rel="noopener noreferrer">
+                Firebase Analytics Privacy Information
+            </a>
+        </p>
+
+        <h3>C. Firebase Crashlytics</h3>
+
+        <p>
+            We use Firebase Crashlytics to identify application errors
+            and improve stability.
+        </p>
+
+        <p>Crashlytics may collect:</p>
+
+        <ul>
+            <li>Crash reports and stack traces</li>
+            <li>Device model and operating system information</li>
+            <li>App version</li>
+            <li>Relevant application state</li>
+            <li>Crash-related diagnostic information</li>
+            <li>Crashlytics installation identifiers</li>
+        </ul>
+
+        <p>
+            This information helps us identify technical problems and
+            improve the App.
+        </p>
+
+        <p>Firebase Privacy Information:</p>
+
+        <p>
+            <a href="https://firebase.google.com/support/privacy"
+               target="_blank" rel="noopener noreferrer">
+                Firebase Privacy Information
+            </a>
+        </p>
+
+        <h3>D. Firebase Remote Config</h3>
+
+        <p>
+            We use Firebase Remote Config to retrieve certain remote
+            application configuration values.
+        </p>
+
+        <p>
+            For example, it allows us to manage certain advertising
+            display settings without requiring an App update.
+        </p>
+
+        <p>
+            Remote Config may process technical information associated
+            with its service operation.
+        </p>
+
+        <p>
+            It is not used by us to upload your hydration records or
+            personal profile information.
+        </p>
+
+        <p>Firebase Privacy Information:</p>
+
+        <p>
+            <a href="https://firebase.google.com/support/privacy"
+               target="_blank" rel="noopener noreferrer">
+                Firebase Privacy Information
+            </a>
+        </p>
+
+        <h3>E. Google Play Billing</h3>
+
+        <p>
+            The App uses Google Play Billing to provide optional
+            Premium purchases.
+        </p>
+
+        <p>Available purchase options may include:</p>
+
+        <ul>
+            <li>Monthly Premium subscription</li>
+            <li>Yearly Premium subscription</li>
+            <li>Lifetime Premium purchase</li>
+        </ul>
+
+        <p>
+            When you initiate a purchase or restore an existing purchase,
+            Google Play processes the transaction and provides
+            purchase-related information to the App.
+        </p>
+
+        <p>This may include:</p>
+
+        <ul>
+            <li>Product identifiers</li>
+            <li>Purchase status</li>
+            <li>Purchase tokens and transaction-related information</li>
+            <li>Subscription status</li>
+            <li>Product pricing information</li>
+        </ul>
+
+        <p>
+            Payments are handled by Google Play.
+        </p>
+
+        <p>
+            We do not directly receive or store your credit card numbers,
+            bank account details, or Google Play payment credentials.
+        </p>
+
+        <p>
+            The App does not use a developer-operated purchase verification
+            server. Purchase information is checked locally using the
+            Google Play Billing information and purchase signature
+            verification.
+        </p>
+
+        <p>Google Privacy Policy:</p>
+
+        <p>
+            <a href="https://policies.google.com/privacy"
+               target="_blank" rel="noopener noreferrer">
+                Google Privacy Policy
+            </a>
+        </p>
+
+        <p>Google Play Billing:</p>
+
+        <p>
+            <a href="https://developer.android.com/google/play/billing"
+               target="_blank" rel="noopener noreferrer">
+                Google Play Billing Documentation
+            </a>
+        </p>
+
+        <h3>F. Google Play In-App Updates</h3>
+
+        <p>
+            The App uses Google Play In-App Updates to check for available
+            application updates and provide update functionality.
+        </p>
+
+        <p>
+            Google Play may process application version, device metadata,
+            and other information required to provide this service.
+        </p>
+
+        <p>
+            <a href="https://policies.google.com/privacy"
+               target="_blank" rel="noopener noreferrer">
+                Google Privacy Policy
+            </a>
+        </p>
+
+        <h3>G. Google Play In-App Reviews</h3>
+
+        <p>
+            The App uses the Google Play In-App Review API to allow users
+            to submit ratings and reviews.
+        </p>
+
+        <p>
+            Google Play may process limited application and device
+            information to determine review eligibility and operate
+            the service.
+        </p>
+
+        <p>
+            <a href="https://policies.google.com/privacy"
+               target="_blank" rel="noopener noreferrer">
+                Google Privacy Policy
+            </a>
+        </p>
+
+        <h3>H. Google User Messaging Platform (UMP)</h3>
+
+        <p>
+            The App uses Google's User Messaging Platform to manage
+            applicable advertising privacy and consent requirements.
+        </p>
+
+        <p>
+            Where required, users may be presented with advertising
+            consent choices.
+        </p>
+
+        <p>
+            The processing of consent-related information is governed
+            by Google's applicable privacy policies.
+        </p>
+
+        <p>
+            <a href="https://policies.google.com/privacy"
+               target="_blank" rel="noopener noreferrer">
+                Google Privacy Policy
+            </a>
+        </p>
+
+        <h2 id="section9">9. Data Safety Summary</h2>
+
+        <p>The following summarizes how the App handles information:</p>
+
+        <h3>Processed and stored locally:</h3>
+
+        <ul>
+            <li>Age, weight, and gender</li>
+            <li>Pregnancy and breastfeeding status</li>
+            <li>Activity and weather preferences</li>
+            <li>Hydration goals</li>
+            <li>Drinking records and history</li>
+            <li>Reminder schedules and preferences</li>
+            <li>General App settings</li>
+        </ul>
+
+        <h3>Information potentially collected by third-party services:</h3>
+
+        <ul>
+            <li>Advertising identifiers and advertising interactions</li>
+            <li>IP address and general network-related information</li>
+            <li>App usage and interaction information</li>
+            <li>Device and operating system information</li>
+            <li>Crash reports and diagnostics</li>
+            <li>App-instance identifiers</li>
+            <li>Purchase and subscription-related information processed through Google Play</li>
+        </ul>
+
+        <h3>Information not intentionally uploaded to our own servers:</h3>
+
+        <ul>
+            <li>Personal hydration profile</li>
+            <li>Pregnancy or breastfeeding status</li>
+            <li>Individual drinking history</li>
+            <li>Locally stored reminder schedules</li>
+            <li>User-selected hydration goals</li>
+        </ul>
+
+        <p>
+            We do not sell your locally stored hydration profile or
+            drinking history.
+        </p>
+
+        <p>
+            Third-party service providers may process information
+            independently under their own privacy policies.
+        </p>
+
+        <h2 id="section10">10. Data Retention and Deletion</h2>
+
+        <h3>Local App Data</h3>
+
+        <p>
+            Your profile information, hydration history, preferences,
+            and reminder settings remain in the App's local storage until
+            you delete or reset them, clear the App's storage, or uninstall
+            the App.
+        </p>
+
+        <h3>Exported Files</h3>
+
+        <p>
+            Files exported by the App remain wherever you choose to save
+            or share them.
+        </p>
+
+        <p>
+            You are responsible for deleting exported copies from your
+            device or other services where you share them.
+        </p>
+
+        <h3>Third-Party Information</h3>
+
+        <p>
+            Information collected by Google AdMob, Firebase, Google Play,
+            and other third-party services is retained according to the
+            respective providers' policies and retention practices.
+        </p>
+
+        <h3>Purchase Information</h3>
+
+        <p>
+            Purchase and subscription records are managed by Google Play
+            according to its applicable policies. Uninstalling the App
+            does not cancel an active subscription.
+        </p>
+
+        <h2 id="section11">11. GDPR Privacy (European Users)</h2>
+
+        <p>
+            If you reside in the European Economic Area (EEA), United
+            Kingdom, or another region with applicable data protection
+            laws, you may have rights regarding personal information
+            processed by relevant service providers.
+        </p>
+
+        <p>These rights may include:</p>
+
+        <ul>
+            <li>Access to personal information</li>
+            <li>Correction of inaccurate information</li>
+            <li>Deletion of eligible personal information</li>
+            <li>Restriction or objection to certain processing</li>
+            <li>Withdrawal of consent where processing relies on consent</li>
+        </ul>
+
+        <p>
+            Where required, the App uses Google's User Messaging Platform
+            to present applicable advertising consent choices.
+        </p>
+
+        <p>
+            You may manage locally stored App information directly through
+            the App or your Android device settings.
+        </p>
+
+        <p>
+            For information collected by third-party providers, you may
+            need to exercise applicable privacy rights directly with
+            those providers.
+        </p>
+
+        <h2 id="section12">12. CCPA / US State Privacy Rights</h2>
+
+        <p>
+            If you reside in California or another US state with applicable
+            privacy laws, you may have certain rights regarding personal
+            information processed by relevant service providers.
+        </p>
+
+        <p>
+            We do not sell your locally stored hydration profile or
+            drinking history.
+        </p>
+
+        <p>
+            Third-party advertising services, including Google AdMob,
+            may process device identifiers, advertising information,
+            and technical information for advertising and measurement
+            purposes.
+        </p>
+
+        <p>
+            You may manage applicable advertising preferences through
+            your device settings and Google's advertising settings.
+        </p>
+
+        <h2 id="section13">13. Children's Privacy</h2>
+
+        <p>
+            Water Tracker &amp; Reminder is not designed to knowingly
+            collect personal information from children under the age of 13.
+        </p>
+
+        <p>
+            The App does not require users to create an account or provide
+            personal information to an external registration service.
+        </p>
+
+        <p>
+            If you are a parent or guardian and believe that a child has
+            provided personal information through a third-party service
+            associated with the App, please contact us so that we can
+            review your concern.
+        </p>
+
+        <h2 id="section14">14. Medical Disclaimer</h2>
+
+        <p>
+            Water Tracker &amp; Reminder is intended for general hydration
+            tracking and reminder purposes only.
+        </p>
+
+        <p>
+            The daily hydration goal calculated by the App is an estimate
+            based on the information provided by the user and the
+            calculation method implemented in the App.
+        </p>
+
+        <p>
+            It is not a medical measurement, diagnosis, treatment
+            recommendation, or substitute for professional medical advice.
+        </p>
+
+        <p>
+            Individual hydration requirements can vary significantly
+            depending on health conditions, climate, physical activity,
+            medications, pregnancy, breastfeeding, and other circumstances.
+        </p>
+
+        <div class="notice">
+            <p><strong>Important Medical Information:</strong></p>
+
+            <ul>
+                <li>The calculated daily water goal may not be accurate for every individual.</li>
+                <li>Users with medical conditions or special hydration requirements should follow their healthcare professional's instructions.</li>
+                <li>Users who have been prescribed fluid restrictions or specific fluid intake requirements must follow their doctor's recommendations instead of relying on the App's calculated goal.</li>
+                <li>Pregnant or breastfeeding users should consult their healthcare professional regarding their individual hydration requirements.</li>
+                <li>Do not use the App to diagnose, treat, or manage a medical condition.</li>
+            </ul>
+        </div>
+
+        <p>
+            You can edit your daily hydration goal and profile information
+            within the App.
+        </p>
+
+        <h2 id="section15">15. Links to Other Websites</h2>
+
+        <p>
+            The App may provide links to third-party services, websites,
+            advertising content, or Google Play services.
+        </p>
+
+        <p>
+            If you open an external link, you may be redirected to a
+            third-party website or application.
+        </p>
+
+        <p>
+            We do not control and are not responsible for the privacy
+            policies, content, or practices of external websites and services.
+        </p>
+
+        <h2 id="section16">16. Data Security</h2>
+
+        <p>
+            We take reasonable measures to protect information processed
+            by the App.
+        </p>
+
+        <p>
+            The App uses Android's application sandbox and local storage
+            mechanisms to help protect your information.
+        </p>
+
+        <p>
+            Your profile information, hydration records, and reminder
+            preferences are not intentionally transmitted to our own servers.
+        </p>
+
+        <p>
+            However, information may be processed by the third-party
+            services described in this policy.
+        </p>
+
+        <p>
+            When you export or share files, their security depends on
+            the destination you choose and the security settings of
+            your device or external service.
+        </p>
+
+        <p>
+            No electronic storage or transmission method can be guaranteed
+            to be completely secure.
+        </p>
+
+        <h2 id="section17">17. Changes to This Privacy Policy</h2>
+
+        <p>
+            We may update this Privacy Policy from time to time to reflect
+            changes in App functionality, permissions, third-party services,
+            or applicable legal requirements.
+        </p>
+
+        <p>
+            Any changes will be published on this page with an updated
+            Effective Date.
+        </p>
+
+        <p>
+            You are encouraged to review this Privacy Policy periodically.
+        </p>
+
+        <h2 id="section18">18. Contact Us</h2>
 
         <p>
             If you have questions, concerns, or requests regarding this
@@ -126,18 +1307,37 @@
             contact us:
         </p>
 
-        <p>
-            <strong>Email:</strong>
-            <a href="mailto:dev.jscodium@gmail.com" class="email-link">
-                dev.jscodium@gmail.com
-            </a>
-        </p>
+        <div class="notice">
+            <p><strong>Email:</strong></p>
+            <p>
+                <a href="mailto:dev.jscodium@gmail.com">
+                    dev.jscodium@gmail.com
+                </a>
+            </p>
+        </div>
 
         <p>
             We will make reasonable efforts to respond to privacy-related
             inquiries.
         </p>
 
-    </div>
+    </main>
+
+    <footer class="footer">
+        <p>
+            &copy; 2026 Water Tracker &amp; Reminder.
+            All rights reserved.
+        </p>
+        <p>
+            For privacy-related inquiries:
+            <a href="mailto:dev.jscodium@gmail.com">
+                dev.jscodium@gmail.com
+            </a>
+        </p>
+    </footer>
+
+</div>
+
 </body>
 </html>
+
